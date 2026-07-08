@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Anshuman 👋
 
-<!--
-**Anshuman6768/Anshuman6768** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Tech Stack & Skills
+- **Core AI:** Prompt Engineering, System Instructions, Few-Shot Learning
+- **Models & Frameworks:** OpenAI (ChatGPT), Anthropic (Claude)
+- 
+- **Tools:** GitHub, Markdown Architecture, API Integration Workflows
 
-Here are some ideas to get you started:
+### 📁 Current Focus
+- 🚀 Documenting advanced prompt engineering techniques and AI automation frameworks.
+- 💼 Open for Full-Time Corporate Roles & Freelance Contract Work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+*“Building intelligent systems, one robust prompt at a time.”*
